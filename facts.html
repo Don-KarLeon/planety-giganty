@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сравнение и факты — Планеты-гиганты</title><meta name="description" content="Научно-познавательный сайт о Юпитере, Сатурне, Уране и Нептуне."><link rel="stylesheet" href="style.css"></head><body>
+
+<header><div class="wrap nav">
+<a class="brand" href="index.html">COSMOS<span>/</span>STUDY</a>
+<nav>
+<a href="index.html" class="">Главная</a>
+<a href="planets.html" class="">Планеты</a>
+<a href="facts.html" class="active">Сравнение и факты</a>
+</nav></div></header>
+
+<main>
+<section class="wrap page-hero"><div class="eyebrow">Страница 03 · Сводные данные</div><h1>Сравнение<br><span style="color:var(--cyan)">и открытия</span></h1><p>Таблица помогает увидеть различия между четырьмя гигантами, а короткая викторина — проверить, насколько хорошо усвоен материал.</p></section>
+<section class="wrap section"><div class="section-head"><div class="eyebrow">Основные параметры</div><h2>Сравнительная таблица</h2><p>Значения округлены; длительность суток указана как период вращения планеты.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Характеристика</th><th>Юпитер</th><th>Сатурн</th><th>Уран</th><th>Нептун</th></tr></thead><tbody>
+<tr><td>Порядок от Солнца</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>Диаметр, км</td><td>142 984</td><td>120 536</td><td>51 118</td><td>49 528</td></tr>
+<tr><td>Сутки, часы</td><td>9,9</td><td>10,7</td><td>17,2</td><td>16,1</td></tr>
+<tr><td>Год, земные годы</td><td>11,9</td><td>29,4</td><td>84</td><td>164,8</td></tr>
+<tr><td>Тип</td><td>Газовый</td><td>Газовый</td><td>Ледяной</td><td>Ледяной</td></tr>
+<tr><td>Известная особенность</td><td>Красное пятно</td><td>Кольца</td><td>Наклон оси</td><td>Сильные ветры</td></tr>
+</tbody></table></div></section>
+<section class="wrap section"><div class="section-head"><div class="eyebrow">Коротко о главном</div><h2>Интересные факты</h2></div>
+<div class="card fact-list">
+<div class="fact"><div class="fact-num">01</div><p><strong>Юпитер — рекордсмен по размерам.</strong> Его диаметр примерно в 11 раз больше диаметра Земли.</p></div>
+<div class="fact"><div class="fact-num">02</div><p><strong>Кольца Сатурна.</strong> Они состоят преимущественно из водяного льда и пыли, а отдельные частицы могут быть очень маленькими или достигать крупных размеров.</p></div>
+<div class="fact"><div class="fact-num">03</div><p><strong>Уран вращается почти «лёжа».</strong> Наклон его оси составляет около 98 градусов.</p></div>
+<div class="fact"><div class="fact-num">04</div><p><strong>Нептун — мир быстрых ветров.</strong> В его атмосфере фиксируются одни из самых быстрых ветров среди планет.</p></div>
+</div></section>
+<section class="wrap section"><div class="section-head"><div class="eyebrow">Самопроверка</div><h2>Мини-викторина</h2><p>Выбери один ответ в каждом вопросе и нажми «Проверить».</p></div>
+<div class="card quiz" id="quiz">
+<div class="question"><h4>1. Какая планета является крупнейшей в Солнечной системе?</h4><label><input type="radio" name="q1" value="0"> Сатурн</label><label><input type="radio" name="q1" value="1"> Юпитер</label><label><input type="radio" name="q1" value="0"> Нептун</label></div>
+<div class="question"><h4>2. Какая планета вращается практически на боку?</h4><label><input type="radio" name="q2" value="1"> Уран</label><label><input type="radio" name="q2" value="0"> Юпитер</label><label><input type="radio" name="q2" value="0"> Марс</label></div>
+<div class="question"><h4>3. Из чего преимущественно состоят кольца Сатурна?</h4><label><input type="radio" name="q3" value="0"> Из раскалённой лавы</label><label><input type="radio" name="q3" value="1"> Из водяного льда и пыли</label><label><input type="radio" name="q3" value="0"> Из чистого газа</label></div>
+<div class="question"><h4>4. Какая планета дальше всего от Солнца?</h4><label><input type="radio" name="q4" value="0"> Уран</label><label><input type="radio" name="q4" value="1"> Нептун</label><label><input type="radio" name="q4" value="0"> Сатурн</label></div>
+<div class="question"><h4>5. Какие планеты относят к ледяным гигантам?</h4><label><input type="radio" name="q5" value="0"> Юпитер и Сатурн</label><label><input type="radio" name="q5" value="1"> Уран и Нептун</label><label><input type="radio" name="q5" value="0"> Земля и Марс</label></div>
+<button class="btn" type="button" onclick="checkQuiz()">Проверить ответы</button><div class="result" id="quiz-result" aria-live="polite"></div>
+</div></section>
+<section class="wrap section"><div class="card"><div class="eyebrow">Космические миссии</div><h2 style="font-family:'Space Grotesk'">Как изучают гиганты?</h2><p style="color:var(--muted)">Автоматические станции Voyager исследовали внешние планеты; Galileo и Juno изучали Юпитер; миссия Cassini подробно исследовала Сатурн, его кольца и спутники. Эти исследования дали учёным изображения и измерения, недоступные наземным телескопам.</p><div class="note"><b>Вывод.</b> Юпитер, Сатурн, Уран и Нептун различаются составом, размерами и атмосферными явлениями. Их исследование помогает понять формирование и эволюцию планетных систем.</div></div></section>
+<section class="wrap section"><div class="section-head"><div class="eyebrow">Для дальнейшего изучения</div><h2>Источники</h2></div><div class="card fact-list">
+<div><a href="https://science.nasa.gov/jupiter/" target="_blank" rel="noopener">NASA — Jupiter</a></div>
+<div><a href="https://science.nasa.gov/saturn/" target="_blank" rel="noopener">NASA — Saturn</a></div>
+<div><a href="https://science.nasa.gov/uranus/" target="_blank" rel="noopener">NASA — Uranus</a></div>
+<div><a href="https://science.nasa.gov/neptune/" target="_blank" rel="noopener">NASA — Neptune</a></div>
+<div><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener">NASA — Planetary Fact Sheet</a></div>
+<div><a href="https://images.nasa.gov/" target="_blank" rel="noopener">NASA Image and Video Library</a></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© Учебный проект «Планеты-гиганты Солнечной системы»</span><span>Материал подготовлен в образовательных целях · Источники: NASA</span></div></footer>
+<script src="script.js"></script></body></html>
